@@ -1,0 +1,137 @@
+{
+  "APP_NAME": "زمر الجنة",
+  "APP_TAGLINE": "أكاديمية تحفيظ القرآن الكريم",
+
+  "NAV": {
+    "DASHBOARD": "الرئيسية",
+    "COURSES": "الدورات",
+    "RECITATIONS": "التسميع",
+    "HOMEWORK": "الواجبات",
+    "ATTENDANCE": "الحضور",
+    "PROGRESS": "التقدم",
+    "PAYMENTS": "المدفوعات",
+    "STUDENTS": "الطلاب",
+    "TEACHERS": "المعلمون",
+    "ANALYTICS": "الإحصائيات",
+    "SALARIES": "الرواتب",
+    "REPORTS": "التقارير",
+    "LOGOUT": "تسجيل الخروج"
+  },
+
+  "AUTH": {
+    "LOGIN": "تسجيل الدخول",
+    "REGISTER": "إنشاء حساب",
+    "EMAIL": "البريد الإلكتروني",
+    "PASSWORD": "كلمة المرور",
+    "NAME": "الاسم",
+    "PHONE": "رقم الهاتف",
+    "WELCOME_BACK": "أهلاً بعودتك",
+    "JOIN_ACADEMY": "انضم إلى زمر الجنة",
+    "HAVE_ACCOUNT": "لديك حساب؟",
+    "NO_ACCOUNT": "ليس لديك حساب؟",
+    "LOGIN_BTN": "دخول",
+    "REGISTER_BTN": "إنشاء الحساب",
+    "LOGGING_IN": "جاري الدخول...",
+    "REGISTERING": "جاري إنشاء الحساب..."
+  },
+
+  "STUDENT": {
+    "DASHBOARD": {
+      "WELCOME": "أهلاً",
+      "MY_RECITATIONS": "تسميعاتي",
+      "AVERAGE_GRADE": "متوسط الدرجات",
+      "ATTENDANCE_RATE": "نسبة الحضور",
+      "MY_POINTS": "نقاطي",
+      "QUICK_ACTIONS": "الإجراءات السريعة",
+      "NEW_RECITATION": "رفع تسميع جديد",
+      "AVAILABLE_COURSES": "الدورات المتاحة",
+      "MY_HOMEWORK": "الواجبات",
+      "TRACK_PROGRESS": "تتبع حفظي",
+      "RECENT_RECITATIONS": "آخر التسميعات",
+      "NO_RECITATIONS": "لا توجد تسميعات حتى الآن."
+    },
+    "UPLOAD": {
+      "TITLE": "رفع تسميع جديد",
+      "SUBTITLE": "سجّل أو ارفع تلاوتك ليتم مراجعتها من قبل المعلم",
+      "SELECT_SURAH": "تحديد الجزء المحفوظ",
+      "SURAH": "السورة",
+      "FROM_AYAH": "من الآية",
+      "TO_AYAH": "إلى الآية",
+      "AUDIO_FILE": "الملف الصوتي",
+      "UPLOAD_FILE": "رفع ملف",
+      "RECORD_DIRECT": "تسجيل مباشر",
+      "CLICK_TO_SELECT": "اضغط لاختيار ملف صوتي",
+      "ALLOWED_TYPES": "MP3, WAV, OGG, WebM — حتى 50 ميجابايت",
+      "SUBMIT": "رفع التسميع",
+      "SUBMITTING": "جاري الرفع...",
+      "SUCCESS": "تم رفع التسميع بنجاح! سيتم مراجعته من المعلم قريباً."
+    }
+  },
+
+  "TEACHER": {
+    "GRADE": "تقييم",
+    "FEEDBACK": "ملاحظات",
+    "SAVE_GRADE": "حفظ التقييم",
+    "SAVING": "جاري الحفظ...",
+    "PENDING_REVIEW": "تسميعات تحتاج مراجعة",
+    "NO_PENDING": "لا توجد تسميعات معلقة 🎉"
+  },
+
+  "COMMON": {
+    "SEARCH": "بحث",
+    "FILTER": "تصفية",
+    "SAVE": "حفظ",
+    "CANCEL": "إلغاء",
+    "DELETE": "حذف",
+    "EDIT": "تعديل",
+    "ADD": "إضافة",
+    "CONFIRM": "تأكيد",
+    "YES": "نعم",
+    "NO": "لا",
+    "LOADING": "جاري التحميل...",
+    "NO_DATA": "لا توجد بيانات",
+    "ACTIONS": "الإجراءات",
+    "STATUS": "الحالة",
+    "DATE": "التاريخ",
+    "AMOUNT": "المبلغ",
+    "NAME": "الاسم",
+    "PREVIOUS": "السابق",
+    "NEXT": "التالي"
+  },
+
+  "STATUS": {
+    "PENDING": "قيد المراجعة",
+    "REVIEWED": "تمت المراجعة",
+    "GRADED": "مقيّم",
+    "PRESENT": "حاضر",
+    "ABSENT": "غائب",
+    "LATE": "متأخر",
+    "EXCUSED": "معذور",
+    "PAID": "مدفوع",
+    "OVERDUE": "متأخر",
+    "CANCELLED": "ملغي",
+    "ACTIVE": "نشط",
+    "INACTIVE": "معطل"
+  },
+
+  "LEVEL": {
+    "BEGINNER": "مبتدئ",
+    "INTERMEDIATE": "متوسط",
+    "ADVANCED": "متقدم"
+  },
+
+  "BADGE": {
+    "BRONZE": "برونزي",
+    "SILVER": "فضي",
+    "GOLD": "ذهبي",
+    "PLATINUM": "بلاتيني"
+  },
+
+  "ERRORS": {
+    "REQUIRED": "هذا الحقل مطلوب",
+    "INVALID_EMAIL": "بريد إلكتروني غير صالح",
+    "MIN_LENGTH_6": "6 أحرف على الأقل",
+    "LOGIN_FAILED": "خطأ في تسجيل الدخول",
+    "NETWORK_ERROR": "خطأ في الشبكة، يرجى المحاولة لاحقاً"
+  }
+}

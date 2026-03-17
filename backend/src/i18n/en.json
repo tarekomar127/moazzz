@@ -1,0 +1,65 @@
+{
+  "success": "Operation completed successfully",
+  "error": "Something went wrong",
+  "not_found": "Resource not found",
+  "unauthorized": "Unauthorized access",
+  "forbidden": "You do not have permission to perform this action",
+  "validation_error": "Validation error in provided data",
+  "server_error": "Server error, please try again later",
+
+  "user_registered": "Account registered successfully",
+  "user_login": "Logged in successfully",
+  "user_logout": "Logged out successfully",
+  "user_not_found": "User not found",
+  "user_exists": "Email is already registered",
+  "wrong_password": "Incorrect password",
+  "password_changed": "Password changed successfully",
+  "user_created": "User created successfully",
+  "user_updated": "User updated successfully",
+  "user_deleted": "User deleted successfully",
+  "account_inactive": "Account is inactive, contact administration",
+
+  "course_created": "Course created successfully",
+  "course_updated": "Course updated successfully",
+  "course_deleted": "Course deleted successfully",
+  "course_not_found": "Course not found",
+  "enrolled": "Enrolled in course successfully",
+  "unenrolled": "Unenrolled from course successfully",
+  "already_enrolled": "You are already enrolled in this course",
+  "not_enrolled": "You are not enrolled in this course",
+  "course_full": "Course is full",
+  "student_added": "Student added to course",
+  "student_removed": "Student removed from course",
+
+  "recitation_submitted": "Recitation submitted successfully",
+  "recitation_graded": "Recitation graded successfully",
+  "recitation_not_found": "Recitation not found",
+  "recitation_deleted": "Recitation deleted successfully",
+  "audio_not_found": "Audio file not found",
+  "invalid_audio": "Only audio files are allowed",
+
+  "attendance_recorded": "Attendance recorded successfully",
+  "attendance_updated": "Attendance updated successfully",
+  "attendance_not_found": "Attendance record not found",
+
+  "homework_created": "Homework created successfully",
+  "homework_updated": "Homework updated successfully",
+  "homework_deleted": "Homework deleted successfully",
+  "homework_not_found": "Homework not found",
+  "homework_submitted": "Homework submitted successfully",
+  "homework_graded": "Homework graded successfully",
+
+  "payment_created": "Payment record created successfully",
+  "payment_updated": "Payment status updated successfully",
+  "payment_not_found": "Payment record not found",
+
+  "salary_created": "Salary record created successfully",
+  "salary_updated": "Salary updated successfully",
+  "salary_not_found": "Salary record not found",
+
+  "notification_read": "Notification marked as read",
+  "notifications_read": "All notifications marked as read",
+
+  "invalid_token": "Token is invalid or expired",
+  "token_required": "Authentication required"
+}

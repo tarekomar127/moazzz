@@ -1,0 +1,137 @@
+{
+  "APP_NAME": "Zomor Al Jannah",
+  "APP_TAGLINE": "Quran Memorization Academy",
+
+  "NAV": {
+    "DASHBOARD": "Dashboard",
+    "COURSES": "Courses",
+    "RECITATIONS": "Recitations",
+    "HOMEWORK": "Homework",
+    "ATTENDANCE": "Attendance",
+    "PROGRESS": "Progress",
+    "PAYMENTS": "Payments",
+    "STUDENTS": "Students",
+    "TEACHERS": "Teachers",
+    "ANALYTICS": "Analytics",
+    "SALARIES": "Salaries",
+    "REPORTS": "Reports",
+    "LOGOUT": "Logout"
+  },
+
+  "AUTH": {
+    "LOGIN": "Login",
+    "REGISTER": "Create Account",
+    "EMAIL": "Email Address",
+    "PASSWORD": "Password",
+    "NAME": "Full Name",
+    "PHONE": "Phone Number",
+    "WELCOME_BACK": "Welcome Back",
+    "JOIN_ACADEMY": "Join Zomor Al Jannah",
+    "HAVE_ACCOUNT": "Already have an account?",
+    "NO_ACCOUNT": "Don't have an account?",
+    "LOGIN_BTN": "Sign In",
+    "REGISTER_BTN": "Create Account",
+    "LOGGING_IN": "Signing in...",
+    "REGISTERING": "Creating account..."
+  },
+
+  "STUDENT": {
+    "DASHBOARD": {
+      "WELCOME": "Welcome",
+      "MY_RECITATIONS": "My Recitations",
+      "AVERAGE_GRADE": "Average Grade",
+      "ATTENDANCE_RATE": "Attendance Rate",
+      "MY_POINTS": "My Points",
+      "QUICK_ACTIONS": "Quick Actions",
+      "NEW_RECITATION": "Upload New Recitation",
+      "AVAILABLE_COURSES": "Available Courses",
+      "MY_HOMEWORK": "Homework",
+      "TRACK_PROGRESS": "Track Progress",
+      "RECENT_RECITATIONS": "Recent Recitations",
+      "NO_RECITATIONS": "No recitations yet."
+    },
+    "UPLOAD": {
+      "TITLE": "Upload New Recitation",
+      "SUBTITLE": "Record or upload your recitation for teacher review",
+      "SELECT_SURAH": "Select Memorized Section",
+      "SURAH": "Surah",
+      "FROM_AYAH": "From Ayah",
+      "TO_AYAH": "To Ayah",
+      "AUDIO_FILE": "Audio File",
+      "UPLOAD_FILE": "Upload File",
+      "RECORD_DIRECT": "Record Live",
+      "CLICK_TO_SELECT": "Click to select an audio file",
+      "ALLOWED_TYPES": "MP3, WAV, OGG, WebM — up to 50MB",
+      "SUBMIT": "Submit Recitation",
+      "SUBMITTING": "Uploading...",
+      "SUCCESS": "Recitation submitted! Your teacher will review it soon."
+    }
+  },
+
+  "TEACHER": {
+    "GRADE": "Grade",
+    "FEEDBACK": "Feedback",
+    "SAVE_GRADE": "Save Grade",
+    "SAVING": "Saving...",
+    "PENDING_REVIEW": "Recitations Pending Review",
+    "NO_PENDING": "No pending recitations 🎉"
+  },
+
+  "COMMON": {
+    "SEARCH": "Search",
+    "FILTER": "Filter",
+    "SAVE": "Save",
+    "CANCEL": "Cancel",
+    "DELETE": "Delete",
+    "EDIT": "Edit",
+    "ADD": "Add",
+    "CONFIRM": "Confirm",
+    "YES": "Yes",
+    "NO": "No",
+    "LOADING": "Loading...",
+    "NO_DATA": "No data available",
+    "ACTIONS": "Actions",
+    "STATUS": "Status",
+    "DATE": "Date",
+    "AMOUNT": "Amount",
+    "NAME": "Name",
+    "PREVIOUS": "Previous",
+    "NEXT": "Next"
+  },
+
+  "STATUS": {
+    "PENDING": "Pending",
+    "REVIEWED": "Reviewed",
+    "GRADED": "Graded",
+    "PRESENT": "Present",
+    "ABSENT": "Absent",
+    "LATE": "Late",
+    "EXCUSED": "Excused",
+    "PAID": "Paid",
+    "OVERDUE": "Overdue",
+    "CANCELLED": "Cancelled",
+    "ACTIVE": "Active",
+    "INACTIVE": "Inactive"
+  },
+
+  "LEVEL": {
+    "BEGINNER": "Beginner",
+    "INTERMEDIATE": "Intermediate",
+    "ADVANCED": "Advanced"
+  },
+
+  "BADGE": {
+    "BRONZE": "Bronze",
+    "SILVER": "Silver",
+    "GOLD": "Gold",
+    "PLATINUM": "Platinum"
+  },
+
+  "ERRORS": {
+    "REQUIRED": "This field is required",
+    "INVALID_EMAIL": "Invalid email address",
+    "MIN_LENGTH_6": "At least 6 characters",
+    "LOGIN_FAILED": "Login failed",
+    "NETWORK_ERROR": "Network error, please try again"
+  }
+}

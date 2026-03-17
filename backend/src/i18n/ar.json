@@ -1,0 +1,65 @@
+{
+  "success": "تمت العملية بنجاح",
+  "error": "حدث خطأ ما",
+  "not_found": "العنصر المطلوب غير موجود",
+  "unauthorized": "غير مصرح بالوصول",
+  "forbidden": "ليس لديك صلاحية للقيام بهذا الإجراء",
+  "validation_error": "يوجد خطأ في البيانات المدخلة",
+  "server_error": "خطأ في الخادم، يرجى المحاولة لاحقاً",
+
+  "user_registered": "تم تسجيل الحساب بنجاح",
+  "user_login": "تم تسجيل الدخول بنجاح",
+  "user_logout": "تم تسجيل الخروج بنجاح",
+  "user_not_found": "المستخدم غير موجود",
+  "user_exists": "البريد الإلكتروني مسجل مسبقاً",
+  "wrong_password": "كلمة المرور غير صحيحة",
+  "password_changed": "تم تغيير كلمة المرور بنجاح",
+  "user_created": "تم إنشاء المستخدم بنجاح",
+  "user_updated": "تم تحديث بيانات المستخدم بنجاح",
+  "user_deleted": "تم حذف المستخدم بنجاح",
+  "account_inactive": "الحساب معطل، تواصل مع الإدارة",
+
+  "course_created": "تم إنشاء الدورة بنجاح",
+  "course_updated": "تم تحديث الدورة بنجاح",
+  "course_deleted": "تم حذف الدورة بنجاح",
+  "course_not_found": "الدورة غير موجودة",
+  "enrolled": "تم الالتحاق بالدورة بنجاح",
+  "unenrolled": "تم إلغاء الالتحاق بالدورة",
+  "already_enrolled": "أنت ملتحق بهذه الدورة مسبقاً",
+  "not_enrolled": "لست ملتحقاً بهذه الدورة",
+  "course_full": "الدورة مكتملة العدد",
+  "student_added": "تم إضافة الطالب إلى الدورة",
+  "student_removed": "تم إزالة الطالب من الدورة",
+
+  "recitation_submitted": "تم رفع التسميع بنجاح",
+  "recitation_graded": "تم تقييم التسميع بنجاح",
+  "recitation_not_found": "التسميع غير موجود",
+  "recitation_deleted": "تم حذف التسميع بنجاح",
+  "audio_not_found": "الملف الصوتي غير موجود",
+  "invalid_audio": "يُسمح فقط بالملفات الصوتية",
+
+  "attendance_recorded": "تم تسجيل الحضور بنجاح",
+  "attendance_updated": "تم تحديث الحضور بنجاح",
+  "attendance_not_found": "سجل الحضور غير موجود",
+
+  "homework_created": "تم إنشاء الواجب بنجاح",
+  "homework_updated": "تم تحديث الواجب بنجاح",
+  "homework_deleted": "تم حذف الواجب بنجاح",
+  "homework_not_found": "الواجب غير موجود",
+  "homework_submitted": "تم تسليم الواجب بنجاح",
+  "homework_graded": "تم تقييم الواجب بنجاح",
+
+  "payment_created": "تم إنشاء سجل الدفع بنجاح",
+  "payment_updated": "تم تحديث حالة الدفع بنجاح",
+  "payment_not_found": "سجل الدفع غير موجود",
+
+  "salary_created": "تم إنشاء سجل الراتب بنجاح",
+  "salary_updated": "تم تحديث الراتب بنجاح",
+  "salary_not_found": "سجل الراتب غير موجود",
+
+  "notification_read": "تم تحديد الإشعار كمقروء",
+  "notifications_read": "تم تحديد جميع الإشعارات كمقروءة",
+
+  "invalid_token": "الرمز التعريفي غير صالح أو منتهي الصلاحية",
+  "token_required": "يجب تسجيل الدخول أولاً"
+}
